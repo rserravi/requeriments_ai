@@ -1,0 +1,1 @@
+La aplicación debe permitir al usuario iniciar sesión utilizando correo electrónico y contraseña.
