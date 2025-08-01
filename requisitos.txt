@@ -1,0 +1,15 @@
+1. El sistema debe permitir al usuario tomar una selfie en vivo y visualizarla en el móvil.
+2. El sistema debe ser capaz de detectar identificación (sexo y edad) y forma de la cara para visajismo y ofrecer maquillaje y peinado adaptados, utilizando un modelo de IA entrenado explicitamente para análisis facial.
+3. El sistema debe incluir un conjunto predeterminado de estilos (casual, day, night) para peinados y maquillajes que se puedan aplicar a la selfie.
+4. El sistema debe permitir al usuario personalizar los estilos con diferentes texturas, colores y efectos visuales.
+5. El sistema debe analizar las facciones para proponer looks adaptados, utilizando técnicas de aprendizaje automático similares a las usadas por peluqueros y maquilladores profesionales.
+6. El sistema debe mostrar 3 looks sugeridos después del análisis facial (uno "casual", uno para el trabajo y otro para fiesta o noche) y permitir al usuario escoger el look para probarlo.
+7. El sistema debe incluir la lista de productos de maquillaje y peinado sugerida, que incluyan pinturas, maquillajes, labiales, etc., y también utensilios como pinceles, rizadores de pestaña, etc.
+8. El sistema debe permitir la exportación de imágenes y videos en formato estándar del móvil, con calidad máxima ajustada según las características del dispositivo.
+9. El sistema no debe requerir hardware adicional más allá del móvil del usuario.
+10. El sistema debe almacenar información personal del usuario solo con su consentimiento explícito.
+11. El sistema debe proporcionar una "lista de la compra" de los materiales de maquillaje usados después de que el usuario haya escogido y modificado un look, con sugerencias específicas para cada estilo.
+12. El sistema no debe almacenar ni compartir información personal del usuario sin su consentimiento explícito.
+13. El sistema debe comunicarse con el usuario sobre la propuesta de lista de la compra de materiales de maquillaje usados a través de un botón que permite probar y comprar los productos, solo dentro de la aplicación abierta.
+14. El sistema debe contemplar la posibilidad de integración con otras aplicaciones o servicios en el futuro, como exportación a redes sociales.
+15. El sistema debe manejar errores y problemas técnicos proporcionando mensajes de error claros y específicos al usuario.

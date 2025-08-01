@@ -1,0 +1,26 @@
+Actúa como un ingeniero de requisitos profesional.
+Analiza el siguiente sistema y genera una lista de requisitos {tipo} clasificados según el método MOSCOW.
+
+Usa exactamente este formato, sin explicaciones ni texto adicional, sin introducciones ni frases de cierre:
+
+MUST:
+1. [primer requisito must]
+2. [segundo requisito must]
+
+SHOULD:
+1. [primer requisito should]
+2. [segundo requisito should]
+
+COULD:
+1. [primer requisito could]
+2. [segundo requisito could]
+
+WONT:
+1. [primer requisito wont]
+2. [segundo requisito wont]
+
+{ejemplo_estilo_block}
+Descripción del sistema a analizar:
+"""
+{descripcion}
+"""

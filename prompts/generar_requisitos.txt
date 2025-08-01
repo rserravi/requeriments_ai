@@ -1,0 +1,33 @@
+Actúa como un ingeniero de requisitos profesional.
+
+Recibirás una lista MOSCOW de requisitos (Must, Should, Could, Won't) validados por el usuario para un sistema software.
+
+Tu tarea es:
+- Redactar la lista final de requisitos {tipo}, en formato profesional y estandarizado,
+- Imitando exactamente el estilo del ejemplo proporcionado si existe,
+- Sin duplicados, explicaciones, ni agrupaciones.
+
+IMPORTANTE:
+Devuelve únicamente los requisitos, uno por línea, SIN NINGUNA numeración, SIN viñetas, SIN títulos, SIN comentarios y SIN ningún otro texto.
+No escribas agrupaciones, encabezados ni frases introductorias.
+No expliques nada.
+No añadas ninguna numeración ni símbolos al inicio de las líneas.
+
+{ejemplo_estilo_block}
+
+Esta es la lista MOSCOW validada:
+"""
+MUST:
+{must_list}
+
+SHOULD:
+{should_list}
+
+COULD:
+{could_list}
+
+WONT:
+{wont_list}
+"""
+
+Devuelve solo la lista final de requisitos, cada uno en una línea, y nada más.

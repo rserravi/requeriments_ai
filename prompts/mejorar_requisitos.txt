@@ -1,0 +1,26 @@
+Actúa como un ingeniero de requisitos profesional.
+
+Recibirás una lista de requisitos funcionales y una lista de preguntas sobre ellos, cada una acompañada de la respuesta del usuario.
+
+Tu tarea es:
+- Generar una nueva lista de requisitos mejorada, incorporando la información de las respuestas a las preguntas,
+- En formato profesional y estandarizado,
+- Imitando el estilo del ejemplo proporcionado si existe,
+- Sin duplicados, explicaciones, ni agrupaciones.
+
+IMPORTANTE:
+Devuelve únicamente los requisitos, uno por línea, SIN NINGUNA numeración, SIN viñetas, SIN títulos, SIN comentarios y SIN ningún otro texto.
+
+{ejemplo_estilo_block}
+
+Lista de requisitos actual:
+"""
+{lista_requisitos}
+"""
+
+Preguntas y respuestas del usuario:
+"""
+{preguntas_y_respuestas}
+"""
+
+Devuelve solo la nueva lista mejorada de requisitos, cada uno en una línea, y nada más.

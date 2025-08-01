@@ -1,1 +1,2 @@
-La aplicación debe permitir al usuario iniciar sesión utilizando correo electrónico y contraseña.
+La aplicación debe mostrar el login de LoginSas a usuarios no registrados
+La aplicación, una vez registrado, mostrará el Dashboard al usuario
